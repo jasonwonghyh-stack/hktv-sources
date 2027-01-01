@@ -31,6 +31,10 @@ http://cdn5.163189.xyz/163189/tvbxh2
 http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u
 #EXTINF:-1 tvg-id="iCableNews.hk@HD" group-title="凤凰与新闻财经",香港有线新闻台
 http://cm61-10-2-143.hkcable.com.hk/live_freedirect/freehd209_h.live/playlist.m3u8
+#EXTINF:-1 tvg-id="NowNews.hk@HD" group-title="凤凰与新闻财经",Now 新闻台
+https://fast.hidns.vip/163189/now
+#EXTINF:-1 tvg-id="NowNews.hk@HD" group-title="凤凰与新闻财经",Now 新闻台
+http://cdn5.163189.xyz/163189/now
 #EXTINF:-1 tvg-id="PetClubTV.hk@SD" tvg-logo="https://i.imgur.com/ykPNNwQ.png" group-title="电影与综合",Pet Club TV
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV13" group-title="央视与卫视",CCTV-13 新闻
