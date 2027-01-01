@@ -1,0 +1,47 @@
+#EXTM3U x-tvg-url="https://epg.kanya.io/us/guide.xml.gz"
+#EXTINF:-1 tvg-id="TVBNews.hk@HD" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB4.png" group-title="无线 TVB",TVB 无线新闻台
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
+#EXTINF:-1 tvg-id="Pearl.hk@SD" tvg-logo="https://i.imgur.com/UPdcMkW.png" group-title="无线 TVB",TVB 明珠台
+http://cdn5.163189.xyz/163189/mzt
+#EXTINF:-1 tvg-id="Pearl.hk@SD" tvg-logo="https://i.imgur.com/UPdcMkW.png" group-title="无线 TVB",TVB 明珠台
+https://cdn3.indevs.in/stream/tvb/mzt/
+#EXTINF:-1 tvg-id="Pearl.hk@SD" tvg-logo="https://i.imgur.com/UPdcMkW.png" group-title="无线 TVB",TVB 明珠台
+http://cdn5.163189.xyz/163189/mztvtt
+#EXTINF:-1 tvg-id="Pearl.hk@SD" tvg-logo="https://i.imgur.com/UPdcMkW.png" group-title="无线 TVB",TVB 明珠台
+https://cdn10.fast.hidns.vip/163189/mzt/
+#EXTINF:-1 tvg-id="Pearl.hk@SD" tvg-logo="https://i.imgur.com/UPdcMkW.png" group-title="无线 TVB",TVB 明珠台
+http://27.41.251.17:1080/hls/568/index.m3u8
+#EXTINF:-1 tvg-id="Pearl.hk@SD" tvg-logo="https://i.imgur.com/UPdcMkW.png" group-title="无线 TVB",TVB 明珠台
+http://112.92.129.96:9898/hls/110/index.m3u8
+#EXTINF:-1 tvg-id="Pearl.hk@SD" tvg-logo="https://i.imgur.com/UPdcMkW.png" group-title="无线 TVB",TVB 明珠台
+http://183.239.108.37:1698/hls/93/index.m3u8
+#EXTINF:-1 tvg-id="Pearl.hk@SD" tvg-logo="https://i.imgur.com/UPdcMkW.png" group-title="无线 TVB",TVB 明珠台
+http://116.77.33.98:44330/tsfile/live/1009_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="Jade.hk@SD" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB1.png" group-title="无线 TVB",TVB 翡翠台
+http://cdn5.163189.xyz/163189/fct2
+#EXTINF:-1 tvg-id="Jade.hk@SD" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB1.png" group-title="无线 TVB",TVB 翡翠台
+https://cdn3.indevs.in/stream/tvb/fct4k/
+#EXTINF:-1 tvg-id="Jade.hk@SD" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB1.png" group-title="无线 TVB",TVB 翡翠台
+https://cdn3.indevs.in/stream/tvb/fct/
+#EXTINF:-1 tvg-id="Jade.hk@SD" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB1.png" group-title="无线 TVB",TVB 翡翠台
+https://cdn10.fast.hidns.vip/163189/fct/
+#EXTINF:-1 tvg-id="Jade.hk@SD" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB1.png" group-title="无线 TVB",TVB 翡翠台
+http://cdn5.163189.xyz/163189/fct4k
+#EXTINF:-1 tvg-id="TVBPlus.hk@HD" group-title="无线 TVB",TVB Plus
+http://cdn5.163189.xyz/163189/tvbp
+#EXTINF:-1 tvg-id="TVBPlus.hk@HD" group-title="无线 TVB",TVB Plus
+http://cdn5.163189.xyz/163189/tvbpvtt
+#EXTINF:-1 tvg-id="TVBPlus.hk@HD" group-title="无线 TVB",TVB Plus
+https://cdn3.indevs.in/stream/tvb/tvbp/
+#EXTINF:-1 tvg-id="TVBPlus.hk@HD" group-title="无线 TVB",TVB Plus
+https://cdn10.fast.hidns.vip/163189/tvbp/
+#EXTINF:-1 tvg-id="TVBXinghe.hk@SD" group-title="无线 TVB",TVB 星河
+http://112.92.129.96:9898/hls/122/index.m3u8
+#EXTINF:-1 tvg-id="TVBXinghe.hk@SD" group-title="无线 TVB",TVB 星河
+http://cdn5.163189.xyz/163189/tvbxh2
+#EXTINF:-1 tvg-id="iCableNews.hk@HD" group-title="凤凰与新闻财经",香港有线新闻台
+http://cm61-10-2-143.hkcable.com.hk/live_freedirect/freehd209_h.live/playlist.m3u8
+#EXTINF:-1 tvg-id="iCableNews.hk@HD" group-title="凤凰与新闻财经",香港有线新闻台
+http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u8
+#EXTINF:-1 tvg-id="PetClubTV.hk@SD" tvg-logo="https://i.imgur.com/ykPNNwQ.png" group-title="电影与综合",Pet Club TV
+https://petclub-samsungaus.amagi.tv/playlist.m3u8
