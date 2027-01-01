@@ -2,27 +2,25 @@
 #EXTINF:-1 tvg-id="TVBNews.hk@HD" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB4.png" group-title="无线 TVB",TVB 无线新闻台
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
 #EXTINF:-1 tvg-id="Pearl.hk@SD" tvg-logo="https://i.imgur.com/UPdcMkW.png" group-title="无线 TVB",TVB 明珠台
-https://cdn3.indevs.in/stream/tvb/mzt/
-#EXTINF:-1 tvg-id="Pearl.hk@SD" tvg-logo="https://i.imgur.com/UPdcMkW.png" group-title="无线 TVB",TVB 明珠台
 http://cdn5.163189.xyz/163189/mzt
-#EXTINF:-1 tvg-id="Jade.hk@SD" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB1.png" group-title="无线 TVB",TVB 翡翠台
-https://cdn3.indevs.in/stream/tvb/fct/
+#EXTINF:-1 tvg-id="Pearl.hk@SD" tvg-logo="https://i.imgur.com/UPdcMkW.png" group-title="无线 TVB",TVB 明珠台
+https://cdn3.indevs.in/stream/tvb/mzt/
 #EXTINF:-1 tvg-id="Jade.hk@SD" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB1.png" group-title="无线 TVB",TVB 翡翠台
 http://cdn5.163189.xyz/163189/fct2
+#EXTINF:-1 tvg-id="Jade.hk@SD" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB1.png" group-title="无线 TVB",TVB 翡翠台
+https://cdn3.indevs.in/stream/tvb/fct/
 #EXTINF:-1 tvg-id="TVBPlus.hk@HD" group-title="无线 TVB",TVB Plus (原 J2)
 http://cdn5.163189.xyz/163189/tvbp
 #EXTINF:-1 tvg-id="TVBPlus.hk@HD" group-title="无线 TVB",TVB Plus (原 J2)
 https://cdn3.indevs.in/stream/tvb/tvbp/
 #EXTINF:-1 tvg-id="TVBXinghe.hk@SD" group-title="无线 TVB",TVB 星河
 http://cdn5.163189.xyz/163189/tvbxh2
-#EXTINF:-1 tvg-id="iCableNews.hk@HD" group-title="凤凰与新闻财经",香港有线新闻台
-http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u
-#EXTINF:-1 tvg-id="iCableNews.hk@HD" group-title="凤凰与新闻财经",香港有线新闻台
-http://cm61-10-2-143.hkcable.com.hk/live_freedirect/freehd209_h.live/playlist.m3u8
-#EXTINF:-1 tvg-id="NowNews.hk@HD" group-title="凤凰与新闻财经",Now 新闻台
-https://fast.hidns.vip/163189/now
 #EXTINF:-1 tvg-id="NowNews.hk@HD" group-title="凤凰与新闻财经",Now 新闻台
 http://cdn5.163189.xyz/163189/now
+#EXTINF:-1 tvg-id="iCableNews.hk@HD" group-title="凤凰与新闻财经",香港有线新闻台
+http://cm61-10-2-143.hkcable.com.hk/live_freedirect/freehd209_h.live/playlist.m3u8
+#EXTINF:-1 tvg-id="iCableNews.hk@HD" group-title="凤凰与新闻财经",香港有线新闻台
+http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u
 #EXTINF:-1 tvg-id="PetClubTV.hk@SD" tvg-logo="https://i.imgur.com/ykPNNwQ.png" group-title="电影与综合",Pet Club TV
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV13" group-title="央视与卫视",CCTV-13 新闻
